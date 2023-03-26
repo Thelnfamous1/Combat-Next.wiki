@@ -1,8 +1,8 @@
 Enchantments
 * Added the Cleaving enchantment for axes.
-* Adds 2♥ of damage (increasing by 1♥ per subsequent level) and 0.5 seconds 10 game ticks of shield stunning per level.
-* Maximum level in survival is 3, though the effects continue to scale as expected if higher levels are applied with commands.
-* Incompatible with Sharpness, Bane of Arthropods and Smite
+    * Adds 2♥ of damage (increasing by 1♥ per subsequent level) and 0.5 seconds 10 game ticks of shield stunning per level.
+    * Maximum level in survival is 3, though the effects continue to scale as expected if higher levels are applied with commands.
+    * Incompatible with Sharpness, Bane of Arthropods and Smite
 
 Shields
 * Added a "Shield Indicator" option that displays when the shield is active, similar to the Attack Indicator.
