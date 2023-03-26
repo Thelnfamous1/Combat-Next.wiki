@@ -6,8 +6,8 @@
 
 **Shields**
 * Added a "Shield Indicator" option that displays when the shield is active, similar to the Attack Indicator.
-* Found in the client config file, the available options are "OFF," "Crosshair," or "Hotbar."
-    * "Crosshair" is enabled by default.
+* Found in the client config file, the available options are "0 - OFF," "1 - Crosshair," or "2 - Hotbar."
+    * "1 - Crosshair" is enabled by default.
 * Now activate automatically when crouching.
     * Can be enabled or disabled in the client config file.
     * Only works when in the off-hand.
