@@ -32,7 +32,7 @@
 * Is now activated regardless of whether or not an entity is hit.
 * The Sweeping Edge enchantment itself has been nerfed. It now does 25%/33%/37.5% percent of sweeping damage per level instead of the previous 50%/66%/75%.
 * All tools can now perform the sweep attack if they have the Sweeping Edge enchantment.
-    * Sweeping Edge cannot be applied to non-sword tools in survival, except for axes and pickaxes.
+    * Sweeping Edge cannot be applied to non-sword tools in survival, except for axes.
 
 **Enchantments**
 * Weapon enchantments are now included in the base damage when calculating critical hits and potion effects.
