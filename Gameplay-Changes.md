@@ -13,7 +13,7 @@
 
 **Eating**
 * The eating and drinking animations are interrupted and reset when being hit by a player/mob or a projectile throw from one.
-* Liquids (such as stews, honey, milk, and potions) are consumed faster (20 ticks, was 32 or 40 ticks)
+* Liquids (such as stews, honey, milk, and potions) are consumed faster (20 ticks, was 32 or 40 ticks).
 
 **Hunger**
 * High saturation no longer gives a fast regeneration boost.
